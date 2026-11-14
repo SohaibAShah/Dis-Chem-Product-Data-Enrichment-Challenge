@@ -1,0 +1,80 @@
+﻿record_id,category_group,Product Name,Short Description,Product Description,Nutritional Information,Specifications,T_DEPARTMENT,T_CATEGORY,T_BMC,T_BRAND,T_ARTICLE_CATEGORY,T_WEIGHT_UNIT,VOLUME,T_VOLUME_UNIT,do_not_predict_fields
+462331,BABY CLOTHING,Snuggletime Nautica Blue Whale Wash Cloths 4 Pack 25cm x 25cm,The Snuggletime nautica blue whale wash cloths 4 pack features soft and absorbent baby washcloths designed for gentle daily cleansing. Each cloth is crafted from comfortable fabric and enhanced with an adorable embroidered character.,"Snuggletime washcloths are soft and absorbent, ideal for delicate baby skin during bath time or clean-ups. This 4-pack features a charming blue whale theme with adorable embroidered character details. Made from a combination of cotton terry and waffle weave fabric, these cloths provide a gentle texture for everyday use. Specifications:, soft and absorbent texture, adorable embroidered character design, 100% cotton terry and waffle weave fabric, size: 25cm x 25cm, pack quantity: 4 pack, colour: blue and white, suitable from 0 months+.
+
+Usage Instructions:
+• Machine washable.",{},<table><tr><td>Size</td><td>25cm</td></tr><tr><td>Colour</td><td>Blue And White</td></tr><tr><td>Pack Size</td><td>[MASKED]</td></tr></table>,BOYS CLOTHING,BOYS TOWELING,BOYS TOWELS,Snuggletime,Single article,Gram,0.648,Cubic decimeter,"[""ingredient_information"",""nutritional_information"",""medicine_supplement_fields"",""category_specific_fields""]"
+203412003,BABY FOOD AND FEEDING,PURITY From 6 Months Yoghurt with Banana Mixed Berries & Apple Yogi 110ml,,,"{""nutrients"":{""Energy (kJ)"":{""per_100g"":""[MASKED]"",""per_serving"":""[MASKED]"",""percent_nrv"":null},""Carbohydrate (g)"":{""per_100g"":""15"",""per_serving"":""18"",""percent_nrv"":null},""Of which total sugar (g)"":{""per_100g"":""[MASKED]"",""per_serving"":""[MASKED]"",""percent_nrv"":null},""Dietary fibre (g)"":{""per_100g"":""[MASKED]"",""per_serving"":""[MASKED]"",""percent_nrv"":null},""Total fat (g)"":{""per_100g"":""[MASKED]"",""per_serving"":null,""percent_nrv"":null},""Of which saturated fat (g)"":{""per_100g"":""0.5"",""per_serving"":""[MASKED]"",""percent_nrv"":null},""Protein (g)"":{""per_100g"":""[MASKED]"",""per_serving"":""[MASKED]"",""percent_nrv"":null},""Total sodium (mg)"":{""per_100g"":""[MASKED]"",""per_serving"":""[MASKED]"",""percent_nrv"":null}},""source_column_labels"":{""per_100g"":""Per 100g"",""per_serving"":""Per Serving (Serving size: 117gram (g))"",""percent_nrv"":""% NRV""},""serving_size"":""117gram (g""}",<table><tr><td>Pack Size</td><td>[MASKED]</td></tr><tr><td>Weight</td><td>[MASKED]</td></tr><tr><td>Height</td><td>[MASKED]</td></tr><tr><td>Depth</td><td>[MASKED]</td></tr><tr><td>Width</td><td>82</td></tr><tr><td>Serving Size</td><td>[MASKED]</td></tr><tr><td>Flavour</td><td>[MASKED]</td></tr><tr><td>Packaging Type</td><td>[MASKED]</td></tr><tr><td>Certifications</td><td>[MASKED]</td></tr></table>,BABY FOODS,BABY PUREE'S,POUCHES,Purity,Variant,Kilogram,0.020,Cubic decimeter,"[""warranty"",""cleaning_and_care"",""medicine_supplement_fields"",""category_specific_fields""]"
+422169,BABY HARDWARE,Cybex Solution S2 I-Fix Deep Black 6.2kg,The cybex solution s2 i-fix in deep black is a high-back booster car seat designed to grow with children from approximately 3 to 12 years of age. It features a patented reclining headrest and an advanced linear side-impact protection system to ensure safety and comfort during travel.,"Engineered to adapt as your child grows, the cybex solution s2 i-fix deep black 6.2kg accommodates children from 100 cm to 150 cm tall. It incorporates a patented reclining headrest that helps prevent the child's head from tipping forward while sleeping, keeping it securely within the safety zone. Coupled with an optimized integrated linear side-impact protection system plus and an energy-absorbing shell, it reduces the force of a side-impact collision. Additional comfort features include a 12-position height-adjustable headrest that can be easily adjusted with one hand, and an integrated air ventilation system to maintain a pleasant seating temperature on warm days. Installation is simplified using isofix connect for enhanced stability and safety. Specifications:, brand: cybex, model: solution s2 i-fix, colour: deep black, age range: from approximately 3 years up to 12 years, child height compatibility: 100 cm – 150 cm, product weight: 6.2 kg, dimensions: 40.5 cm (length) x 50 cm (width) x 61 cm - 81 cm (height), safety certification: un r129/03, installation type: isofix and/or 3-point vehicle seat belt.
+
+Usage Instructions:
+• Install forward-facing using the vehicle's 3-point automatic seat belt, with or without the isofix connectors. Adjust the 12-position headrest to fit the height of the child as they grow. Fabric covers are machine washable at 30°c.",{},,TRAVEL,CAR SEATS,1/2/3,Cybex,Single article,Kilogram,,,"[""ingredient_information"",""nutritional_information"",""medicine_supplement_fields"",""category_specific_fields""]"
+416241,BABY HEALTH,Nûby Avocado Muncher Silicone + Wood Teether,,,{},,ORAL CARE,TEETHING AIDS,TEETHERS,Nuby,Single article,Kilogram,0.224,Cubic decimeter,"[""ingredient_information"",""nutritional_information"",""medicine_supplement_fields""]"
+423997,BABY HYGIENE,Peaches Cosmetics Baby Oil 200ml,,,{},<table><tr><td>Pack Size</td><td>[MASKED]</td></tr><tr><td>Weight</td><td>[MASKED]</td></tr><tr><td>Height</td><td>168</td></tr><tr><td>Depth</td><td>[MASKED]</td></tr><tr><td>Width</td><td>[MASKED]</td></tr><tr><td>Application Area</td><td>[MASKED]</td></tr><tr><td>Packaging Type</td><td>[MASKED]</td></tr></table>,TOILETRIES,OIL,OILS,Peaches Cosmetics,Single article,Kilogram,0.136,Cubic decimeter,"[""cleaning_and_care"",""nutritional_information"",""medicine_supplement_fields"",""category_specific_fields""]"
+387261,BABY TOYS,John Deere Build A Buddy Corey,,,{},,EDUCATIONAL TOYS,EDUCATIONAL TOYS,LEARNING AND DEVELOP,John Deere,Single article,Kilogram,11.375,Cubic decimeter,"[""ingredient_information"",""nutritional_information"",""medicine_supplement_fields""]"
+388356,BEAUTY,CeraVe Foaming Cleanser 236ml,"Remove excess makeup, dirt and oil. Developed with dermatologists, the foaming gel formula of the cerave foaming cleanser gently cleanses the skin to remove excess makeup, dirt and oil. It contains 3 essential ceramides to help protect the skin barrier. Hyaluronic acid helps to retain the skin’s natural moisture while niacinamide calms the skin.","Developed with dermatologists, the foaming gel formula of the cerave foaming cleanser gently cleanses the skin to remove excess makeup, dirt and oil. It contains 3 essential ceramides to help protect the skin barrier. Hyaluronic acid helps to retain the skin’s natural moisture while niacinamide calms the skin.
+
+Key Features:
+• Removes excess oil: effectively cleanses and removes excess oil without disrupting the skin's natural barrier
+• Non-drying: contains hyaluronic acid to help retain the skin's natural moisture
+• Essential ceramides: formulated with 3 essential ceramides (1, 3, 6-ii) to help restore and maintain the skin’s natural barrier
+• Gentle formula: fragrance-free
+• Non-comedogenic
+• And non-irritating
+• Developed with dermatologists.
+
+Usage Instructions:
+• Use morning and evening. Apply to wet hands and massage into the skin, then rinse thoroughly.
+
+Storage: store in a cool, dry place away from direct sunlight.
+
+
+• Soap free.",{},,FACECARE,GENERAL,CLEANSER/TONER,Cerave,Single article,Kilogram,0.361,Cubic decimeter,"[""cleaning_and_care"",""nutritional_information"",""medicine_supplement_fields"",""category_specific_fields""]"
+458239,BEAUTY EXPENSE,Payot Supreme Sublimating Youth Cream 15ml,,,{},,SAMPLES,BEAUTY SAMPLES,SKINCARE SAMPLES,Payot,Single article,Kilogram,0.106,Cubic decimeter,"[""cleaning_and_care"",""nutritional_information"",""medicine_supplement_fields"",""category_specific_fields""]"
+290721,HAIR SALON PROFESSIONAL,Mizani Styling Foam Wrap,"This foam wrap is works best with wavy to very curly hair. A lightweight foaming wrap infused with the nourishing and strengthening properties of monoi oil, shea butter and anti breakage ceramides, this hair foam keeps styles in place and gives wet sets a flawless finish. Specifications apply the foam wrap evenly to damp hair. Comb through, then wrap, twist or style the hair as desired. Sit under","This foam wrap is works best with wavy to very curly hair. A lightweight foaming wrap infused with the nourishing and strengthening properties of monoi oil, shea butter and anti breakage ceramides, this hair foam keeps styles in place and gives wet sets a flawless finish. Specifications apply the foam wrap evenly to damp hair. Comb through, then wrap, twist or style the hair as desired. Sit under dryer until dry. For a voluminous finger wave style, use foam wrap near the scalp. Ingredients aqua/water, oleth-20, polyquaternium-22, polyquaternium-11, decyl glucoside, phenoxyethanol, dimethicone peg-7 cocoate, parfum/fragrance, methylparaben, panthenol, disodium EDTA, benzyl salicylate, limonene, hexyl cinnamal, alpha-isomethyl ionone, peg-75 shea butter glycerides, hydroxycitronellal, amyl cinnamal, benzyl benzoate, eugenol, isoeugenol, linalool, 2-oleamido-1, 3-octadecanediol.",{},,HAIR SALON PROFESSIONAL,SALON PROFESSIONAL,STYLING AIDS,Mizani,Single article,Gram,0.486,Cubic decimeter,"[""nutritional_information"",""medicine_supplement_fields"",""category_specific_fields""]"
+453331002,HOME SCENTS,Price's Candles Black Cherry 411g,"Enjoy the sweet and intense fragrance of ripe black cherries with price's black cherry jar candle. Housed in a classic apothecary jar, this candle offers a clean burn for up to 150 hours. Perfect as a gift or to create a warm ambience in your home.","Price's candles black cherry is a medium jar candle that provides a sweet and intense fragrance, described as the absolutely delicious sweetness of rich, ripe black cherries. The fruity notes evoke the scents of summer's first fruits: cherries and black cherries, with hints of almond, reminiscent of cheesecakes and fruit pies.
+
+The candle features a classic glass apothecary jar with a glass dome lid, making it a suitable gift. The wick is made from 100% natural fibres and the wax is premium-grade paraffin wax for a clean, consistent, non-drip, non-smoking burn that doesn't tunnel. It offers a burn time of up to 90-150 hours.
+
+Price's candles are manufactured in their newtown factory and have a history of providing innovative fragrances, established in 1830. The candle extinguishes safely by replacing the lid.",{},,HOME FRAGRANCE,CANDLES,LUXURY,Price's Candles,Variant,Kilogram,1.721,Cubic decimeter,"[""nutritional_information"",""medicine_supplement_fields"",""category_specific_fields""]"
+43711,NUTRITION CATEGORY,Nature's Choice Cape Creamy Soya Milk Powder 450g,A deliciously creamy instant soya milk powder that can be used in place of milk for drinks or cooking and baking. Calcium and vitamin enriched.,"A deliciously creamy instant soya milk powder that can be used in place of milk for drinks or cooking and baking. Calcium and vitamin enriched.
+
+Key Features:
+• Made with sustainable sourced palm oil
+• Calcium and vitamin enriched
+• Lacto-vegetarian.
+
+Storage: store in a cool, dry place.
+
+Warnings:
+• Not for infant feeding
+• Soya.",{},,NUTRITIONAL FOODS,FREE FROM DAIRY,SOYA MILK,Nature'S Choice,Single article,Kilogram,0.599,Cubic decimeter,"[""cleaning_and_care"",""medicine_supplement_fields"",""category_specific_fields""]"
+461017,PERFUMERY,Adidas Vibes Chill Zone Eau de Parfum 100ml,"The long lasting fragrance, with olibanum & lavender natural essential oils, has a vegan formula and is dermatologically tested. The packaging is made with recycled materials **, discover the full vibes fragrance collection. 6 mood fragrances. *81% agreement in a consumer test of 106 participants. **96% pcr cap, 25% pcr glass, fsc carton","Feel the vibe and feel relaxed with this new adidas fragrance. Vibes chill zone eau de parfum is proven to make you feel positive*. Mellow and spicy, to help you relax and enhance your comfort level. With lavender and notes of vanilla.
+
+Key Features:
+• A relaxing and comforting long lasting adidas eau de parfum proven to make you feel positive
+• With lavender and notes of vanilla
+• With natural essential oils
+• Dermatologically tested
+• Vegan formula
+• Made with recycled materials
+• 81% Agreement in a consumer test of 106 participants.
+
+Usage Instructions:
+• Apply the adidas vibes chill zone eau de parfum to your pulse points (neck, wrists, behind your ears).",{},,FRAGRANCE,MASS,MASS MEN,Adidas,Single article,Gram,0.379,Cubic decimeter,"[""nutritional_information"",""medicine_supplement_fields"",""category_specific_fields""]"
+456890,PERSONAL CARE,"Labello Caring Beauty Rose SPF 30 3-In-1 Lip & Cheek Balm 4,8g","The buttery 3in1 formula for lips and cheeks delivers an intense colour without drying out, provides 24-hour moisture and helps to protect against collagen loss thanks to sun protection with SPF 30.","The buttery 3in1 formula for lips and cheeks delivers an intense colour without drying out, provides 24-hour moisture and helps to protect against collagen loss thanks to sun protection with SPF 30.
+
+Key Features:
+• With vitamin e & organic almond oil
+• Rich colour
+• Last for 24 hours
+• UV protection
+• Buildable colour from soft to intense
+• Long-lasting moisture for soft, smooth lips
+• Skin compatibility dermatologically approved
+• Helps to protect against sun-induced collagen loss (in-vitro test). Collagen is known to keep lips plump and firm.
+
+Storage: store in a cool, dry place.
+
+
+• Dermatologically approved.",{},"<table><tr><td>Pack Size</td><td>[MASKED]</td></tr><tr><td>Weight</td><td>19</td></tr><tr><td>Height</td><td>108</td></tr><tr><td>Depth</td><td>18</td></tr><tr><td>Width</td><td>69</td></tr><tr><td>Application Area</td><td>Lip, Cheeks</td></tr><tr><td>Packaging Material</td><td>[MASKED]</td></tr><tr><td>Packaging Type</td><td>Box</td></tr><tr><td>Recyclable Packaging</td><td>Yes</td></tr></table>",BODY CARE,LIP TREATMENTS,EVERYDAY,Labello,Single article,Kilogram,,Cubic decimeter,"[""cleaning_and_care"",""nutritional_information"",""medicine_supplement_fields""]"
+161864,VITAMINS / HERBAL,Natural Products Moringa Powder 150g,"Boost your daily fruit and vegetable intake with our natural products moringa powder. This versatile, mild-tasting powder is perfect for adding to smoothies, soups, or dips, and is vegan, gluten-free, and packed with nutrients.","This bright green powder can contribute to your recommended daily intake of fruit and vegetables. It has a mild peppery flavour. Add to juice, smoothies, yoghurt, salad, soups, stews or cooked food. It is ideal for adding to dips, for example guacamole, as taking it with a source of fat can improve vitamin a absorption. The product is vegan, gluten and wheat free, dairy free, non-gmo, non-irradiated, refined sugar free, preservative free and additive free. It has a shelf life of 12 months and weighs 150g. The ingredients are 100% organically grown moringa powder from malawi. Although it contains no allergens, it is packed in a facility that may contain soy and tree nuts. Store in a cool, dry place and reseal the bag immediately after opening.",{},,VITAMINS / HERBAL,TRADITIONAL HEALTH,MORINGA,Natural Products,Single article,Gram,0.647,Cubic decimeter,"[""cleaning_and_care"",""category_specific_fields""]"
