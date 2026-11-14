@@ -1,5 +1,7 @@
 import os
 import argparse
+import threading
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import pandas as pd
 from tqdm import tqdm
 from rich.console import Console
@@ -14,8 +16,9 @@ def run_inference(
     sample_sub_path: str = "SampleSubmission.csv",
     output_path: str = "submissions/baseline_submission.csv",
     checkpoint_path: str = "submissions/checkpoint_test_pred.csv",
-    batch_save_interval: int = 25,
-    limit: int = None
+    batch_save_interval: int = 20,
+    limit: int = None,
+    workers: int = 5
 ):
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
     console.print(f"[bold green]Loading test data from {test_path}...[/bold green]")
@@ -26,7 +29,7 @@ def run_inference(
         console.print(f"[yellow]Limiting inference to first {limit} records.[/yellow]")
 
     total_records = len(test_df)
-    console.print(f"Total records to enrich: [bold]{total_records}[/bold]")
+    console.print(f"Total records to enrich: [bold]{total_records}[/bold] using [bold]{workers}[/bold] worker threads.")
 
     # Check for existing checkpoint to resume
     results = []
@@ -38,32 +41,50 @@ def run_inference(
             processed_ids = set(chk_df["article_id"].astype(int))
             console.print(f"[cyan]Resuming from checkpoint! Already processed {len(processed_ids)} records.[/cyan]")
 
-    pipeline = EnrichmentPipeline()
-
-    for idx in tqdm(range(total_records), desc="Processing test records"):
+    items_to_process = []
+    for idx in range(total_records):
         row = test_df.iloc[idx].to_dict()
         rec_id = int(row.get("record_id", row.get("article_id", 0)))
-        
-        if rec_id in processed_ids:
-            continue
-            
-        pred_row = pipeline.enrich_record(row)
-        results.append(pred_row)
-        processed_ids.add(rec_id)
+        if rec_id not in processed_ids:
+            items_to_process.append(row)
 
-        # Batch save checkpoint
-        if len(results) % batch_save_interval == 0:
-            pd.DataFrame(results).to_csv(checkpoint_path, index=False)
+    console.print(f"Records remaining to process: [bold]{len(items_to_process)}[/bold]")
+
+    pipeline = EnrichmentPipeline()
+    lock = threading.Lock()
+    pbar = tqdm(total=len(items_to_process), desc="Enriching test catalogue")
+
+    def process_row(row_dict):
+        res = pipeline.enrich_record(row_dict)
+        with lock:
+            results.append(res)
+            processed_ids.add(int(res["article_id"]))
+            pbar.update(1)
+            if len(results) % batch_save_interval == 0:
+                pd.DataFrame(results).to_csv(checkpoint_path, index=False)
+
+    if workers > 1:
+        with ThreadPoolExecutor(max_workers=workers) as executor:
+            futures = [executor.submit(process_row, row) for row in items_to_process]
+            for future in as_completed(futures):
+                try:
+                    future.result()
+                except Exception as e:
+                    console.print(f"[red]Worker error: {e}[/red]")
+    else:
+        for row in items_to_process:
+            process_row(row)
+
+    pbar.close()
 
     # Save final results in exact test_df order
     res_df = pd.DataFrame(results)
-    # Reorder according to test_df record_ids
     res_df["article_id"] = res_df["article_id"].astype(int)
     test_ids = test_df["record_id"].astype(int).tolist()
     res_df = res_df.set_index("article_id").reindex(test_ids).reset_index()
     res_df = res_df[REQUIRED_COLUMNS]
 
-    # Save final submission
+    # Save final submission with Unix LF line terminator
     res_df.to_csv(output_path, index=False, lineterminator="\n")
     console.print(f"[bold green]Saved final submission to {output_path}![/bold green]")
 
@@ -85,7 +106,8 @@ def run_inference(
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Run Dis-Chem enrichment inference")
     parser.add_argument("--limit", type=int, default=None, help="Limit number of test records to run")
-    parser.add_argument("--batch-size", type=int, default=25, help="Checkpoint batch size")
+    parser.add_argument("--workers", type=int, default=5, help="Number of concurrent worker threads")
+    parser.add_argument("--batch-size", type=int, default=20, help="Checkpoint batch size")
     args = parser.parse_args()
 
-    run_inference(limit=args.limit, batch_save_interval=args.batch_size)
+    run_inference(limit=args.limit, workers=args.workers, batch_save_interval=args.batch_size)
