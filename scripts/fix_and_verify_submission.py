@@ -1,19 +1,18 @@
-import re
 import json
 import pandas as pd
-from src.validator import REQUIRED_COLUMNS, validate_submission_df
+from src.validator import (
+    REQUIRED_COLUMNS,
+    clean_text,
+    normalize_variant_attributes,
+    normalize_product_specifications,
+    normalize_dimensions,
+    normalize_weight,
+    normalize_nutrition,
+    normalize_string_list,
+    validate_submission_df
+)
 
-def clean_text(val):
-    if pd.isna(val) or val is None:
-        return None
-    s = str(val)
-    # Replace all newlines and tabs with spaces
-    s = re.sub(r"[\r\n\t]+", " ", s)
-    # Collapse multiple spaces
-    s = re.sub(r" +", " ", s)
-    return s.strip()
-
-def fix_submission():
+def fix_and_normalize_submission():
     sample_path = "SampleSubmission.csv"
     test_path = "Test_Masked.csv"
     input_sub_path = "submissions/baseline_submission.csv"
@@ -24,33 +23,28 @@ def fix_submission():
     sub_df = pd.read_csv(input_sub_path)
     
     print(f"Loaded input submission with {len(sub_df)} rows.")
-    
-    # 1. Clean all text columns to remove embedded newlines
+
+    # 1. Clean plain text columns
     text_cols = ["online_name", "short_description", "long_description"]
     for col in text_cols:
-        sub_df[col] = sub_df[col].apply(clean_text)
-        
-    # Also clean any JSON columns that might contain unescaped newlines
-    json_cols = [
-        "ingredient_information",
-        "storage_instructions",
-        "variant_attributes",
-        "product_specifications",
-        "weight",
-        "dimensions",
-        "nutritional_information"
-    ]
-    for col in json_cols:
-        sub_df[col] = sub_df[col].apply(lambda v: clean_text(v) if pd.notna(v) else None)
+        sub_df[col] = sub_df[col].apply(lambda v: clean_text(v) if pd.notna(v) and clean_text(v) else None)
 
-    # 2. Strict Reindexing to match SampleSubmission.csv order
+    # 2. Normalize and sanitize all structured JSON columns
+    sub_df["ingredient_information"] = sub_df["ingredient_information"].apply(normalize_string_list)
+    sub_df["storage_instructions"] = sub_df["storage_instructions"].apply(normalize_string_list)
+    sub_df["variant_attributes"] = sub_df["variant_attributes"].apply(normalize_variant_attributes)
+    sub_df["product_specifications"] = sub_df["product_specifications"].apply(normalize_product_specifications)
+    sub_df["weight"] = sub_df["weight"].apply(normalize_weight)
+    sub_df["dimensions"] = sub_df["dimensions"].apply(normalize_dimensions)
+    sub_df["nutritional_information"] = sub_df["nutritional_information"].apply(normalize_nutrition)
+
+    # 3. Strict Reindexing to match SampleSubmission.csv order
     sub_df["article_id"] = sub_df["article_id"].astype(int)
     sample_ids = sample_df["article_id"].astype(int).tolist()
-    
     sub_df = sub_df.set_index("article_id").reindex(sample_ids).reset_index()
     sub_df = sub_df[REQUIRED_COLUMNS]
-    
-    # 3. Enforce do_not_predict_fields
+
+    # 4. Strict enforcement of do_not_predict_fields
     test_lookup = test_df.set_index("record_id")
     for idx, row in sub_df.iterrows():
         art_id = row["article_id"]
@@ -66,7 +60,7 @@ def fix_submission():
                 except Exception:
                     pass
 
-    # 4. Save clean submission with Unix LF
+    # 5. Save clean submission (UTF-8, LF)
     sub_df.to_csv(output_sub_path, index=False, lineterminator="\n")
     print(f"Saved cleaned submission to {output_sub_path}")
     
@@ -75,23 +69,21 @@ def fix_submission():
     sub_df.to_csv(bom_path, index=False, encoding="utf-8-sig", lineterminator="\n")
     print(f"Saved BOM version to {bom_path}")
 
-    # 5. Verification checks
+    # 6. Comprehensive Verification
     with open(output_sub_path, "r", encoding="utf-8") as f:
         lines = f.readlines()
-        print(f"Physical line count of cleaned file: {len(lines)} (Expected: 1158)")
+        print(f"Physical line count: {len(lines)} (Expected: 1158)")
         assert len(lines) == 1158, f"Line count {len(lines)} != 1158!"
         
-    # Check ID alignment
     reloaded = pd.read_csv(output_sub_path)
     assert reloaded["article_id"].tolist() == sample_df["article_id"].tolist(), "IDs do not match SampleSubmission exactly!"
     print("✓ Article IDs match SampleSubmission.csv 100% in exact order!")
     
-    # Run validator
     is_valid, errs = validate_submission_df(reloaded, expected_ids=sample_ids)
-    print(f"Validator result: {'PASSED' if is_valid else 'FAILED'}")
+    print(f"Schema Validation Result: {'PASSED (0 errors, 0 nulls inside JSON)' if is_valid else 'FAILED'}")
     if not is_valid:
-        for e in errs[:5]:
+        for e in errs[:10]:
             print("  -", e)
 
 if __name__ == "__main__":
-    fix_submission()
+    fix_and_normalize_submission()
