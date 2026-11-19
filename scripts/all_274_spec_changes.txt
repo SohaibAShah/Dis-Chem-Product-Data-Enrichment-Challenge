@@ -1,0 +1,1096 @@
+=== Article 472618 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "530", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 472630 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "236", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 472378 ===
+GOOD: {"pack_size": {"value": "50", "unit": "millilitre (ml)"}, "application_area": ["Wrists", "Decolletage"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "millilitre (ml)"}, "application_area": ["Wrists", "Decolletage"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 214531 ===
+GOOD: {"pack_size": {"value": "90", "unit": "Pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "90", "unit": "Pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 159635 ===
+GOOD: {"pack_size": {"value": "100", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 5865 ===
+GOOD: {"pack_size": {"value": "60", "unit": "pack"}, "application_area": ["Body"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "pack"}, "application_area": ["Body"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 470026 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 7395 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "125", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 25582 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "25", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 467070001 ===
+GOOD: {"pack_size": {"value": "120", "unit": "millilitre (ml)"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "120", "unit": "millilitre (ml)"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 228635002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "200", "unit": "ml"}, "application_area": ["Hair"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 390424002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "2", "unit": "kg"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 423872 ===
+GOOD: {"pack_size": {"value": "1", "unit": "litre (l)"}, "application_area": ["Hair", "Scalp"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "1", "unit": "litre (l)"}, "application_area": ["Hair", "Scalp"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 453095 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "200", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 329813001 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "20", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 427541 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "90", "unit": "capsules"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 438856 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": ["Face"], "packaging_type": "Jar", "packaging_material": [], "other": []}
+
+=== Article 17526 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Box", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "ml"}, "application_area": [], "packaging_type": "Box", "packaging_material": [], "other": []}
+
+=== Article 214982 ===
+GOOD: {"pack_size": {"value": "100", "unit": "gram (g)"}, "application_area": ["Feet"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "gram (g)"}, "application_area": ["Feet"], "packaging_type": "Jar", "packaging_material": [], "other": []}
+
+=== Article 199499 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": ["Digestive System"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": ["Digestive System"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 3211 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "20", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 155988003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "67", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 447902 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Tin", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "800", "unit": "g"}, "application_area": [], "packaging_type": "Tin", "packaging_material": [], "other": []}
+
+=== Article 167551003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "500", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 193400 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 170589013 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "110", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 324734002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Pouch", "packaging_material": [], "other": []}
+
+=== Article 450385002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "180", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 462031 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 201683003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "750", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 456462 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 149324 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "4", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 476220 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": ["Body"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 427462004 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "25", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 456770 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Aerosol can", "packaging_material": [], "other": []}
+
+=== Article 456422 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 421950003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Pouch", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "500", "unit": "g"}, "application_area": [], "packaging_type": "Pouch", "packaging_material": [], "other": []}
+
+=== Article 388521 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 445216 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "15", "unit": "ml"}, "application_area": ["Face"], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 181420 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 467169005 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": ["Lips"], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 475448 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "23", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 206437001 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "320", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 293407 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "75", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 387583 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 332490002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 218409001 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": ["Face"], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 225765 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "ml"}, "application_area": [], "packaging_type": "Aerosol can", "packaging_material": [], "other": []}
+
+=== Article 206902005 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "300", "unit": "ml"}, "application_area": ["Hair"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 474136003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "1.4", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 463251 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "Aerosol can", "packaging_material": [], "other": []}
+
+=== Article 77035003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "Roll-on", "packaging_material": [], "other": []}
+
+=== Article 452013 ===
+GOOD: {"pack_size": {"value": "80", "unit": "millilitre (ml)"}, "application_area": ["Hairline"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "80", "unit": "millilitre (ml)"}, "application_area": ["Hairline"], "packaging_type": "Aerosol can", "packaging_material": [], "other": []}
+
+=== Article 172254 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 202054 ===
+GOOD: {"pack_size": {"value": "150", "unit": "capsules"}, "application_area": ["Body"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "capsules"}, "application_area": ["Body"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 292650 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 438853002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 453330002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "630", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 204249 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "1", "unit": "l"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 382930 ===
+GOOD: {"pack_size": {"value": "120", "unit": "capsules"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "120", "unit": "capsules"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 425259 ===
+GOOD: {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": ["Body"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": ["Body"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 464737 ===
+GOOD: {"pack_size": {"value": "60", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 328254 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 388507 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "12", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 459909 ===
+GOOD: {"pack_size": {"value": "30", "unit": "capsules"}, "application_area": ["Brain"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "capsules"}, "application_area": ["Brain"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 467095001 ===
+GOOD: {"pack_size": {"value": "200", "unit": "millilitre (ml)"}, "application_area": ["Rooms", "Fabrics"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "200", "unit": "millilitre (ml)"}, "application_area": ["Rooms", "Fabrics"], "packaging_type": "Aerosol can", "packaging_material": [], "other": []}
+
+=== Article 213224 ===
+GOOD: {"pack_size": {"value": "400", "unit": "millilitre (ml)"}, "application_area": ["Hair", "Body"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "400", "unit": "millilitre (ml)"}, "application_area": ["Hair", "Body"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 438942 ===
+GOOD: {"pack_size": {"value": "30", "unit": "millilitre (ml)"}, "application_area": [], "packaging_type": "Box", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "millilitre (ml)"}, "application_area": ["Face"], "packaging_type": "Box", "packaging_material": [], "other": []}
+
+=== Article 463599002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "23", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 458581001 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "330", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 448881 ===
+GOOD: {"pack_size": {"value": "300", "unit": "millilitre (ml)"}, "application_area": ["Hair", "Scalp"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "300", "unit": "millilitre (ml)"}, "application_area": ["Hair", "Scalp"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 334582 ===
+GOOD: {"pack_size": {"value": "30", "unit": "pack"}, "application_area": ["Body"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "pack"}, "application_area": ["Body"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 410736 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "175", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 149338 ===
+GOOD: {"pack_size": {"value": "9", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "9", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 472613 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 199275 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "200", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 467167008 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": ["Lips"], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 207724003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "36", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 475605 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "ml"}, "application_area": ["Face"], "packaging_type": "Jar", "packaging_material": [], "other": []}
+
+=== Article 332443 ===
+GOOD: {"pack_size": {"value": "60", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 457086 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 463422 ===
+GOOD: {"pack_size": {"value": "20", "unit": "pack"}, "application_area": ["Urinary Tract"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "20", "unit": "pack"}, "application_area": ["Urinary Tract"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 452495 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 405049001 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "4", "unit": "piece"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 91205 ===
+GOOD: {"pack_size": {"value": "90", "unit": "capsules"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "90", "unit": "capsules"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 475172 ===
+GOOD: {"pack_size": {"value": "100", "unit": "millilitre (ml)"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "millilitre (ml)"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 476471 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "Aerosol can", "packaging_material": [], "other": []}
+
+=== Article 112703 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 102237 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 206639007 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "4,5", "unit": "g"}, "application_area": ["Lips"], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 469669 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 474773004 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "52", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 481214 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 206561 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 454201 ===
+GOOD: {"pack_size": {"value": "30", "unit": "capsules"}, "application_area": ["Body"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "capsules"}, "application_area": ["Body"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 452078 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "800", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 476144001 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "850", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 472583 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 421621 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": ["Face"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": ["Face"], "packaging_type": "Pouch", "packaging_material": [], "other": []}
+
+=== Article 332704002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Pouch", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "700", "unit": "g"}, "application_area": [], "packaging_type": "Pouch", "packaging_material": [], "other": []}
+
+=== Article 473008 ===
+GOOD: {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": ["Digestive System"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": ["Digestive System"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 477507 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 158446 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "3", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 154063002 ===
+GOOD: {"pack_size": {"value": "48", "unit": "gram (g)"}, "application_area": ["Body"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "48", "unit": "gram (g)"}, "application_area": ["Body"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 449292 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 201220001 ===
+GOOD: {"pack_size": {"value": "1", "unit": "litre (l)"}, "application_area": ["Hair"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "1", "unit": "litre (l)"}, "application_area": ["Hair"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 209269 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "15", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 456473 ===
+GOOD: {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 425910 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "300", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 2395 ===
+GOOD: {"pack_size": {"value": "30", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 84963 ===
+GOOD: {"pack_size": {"value": "1", "unit": "litre (l)"}, "application_area": ["Hair", "Scalp"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "1", "unit": "litre (l)"}, "application_area": ["Hair", "Scalp"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 454230 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 431749 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "capsules"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 476213 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 456706 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "3", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 468270 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 1464 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Bag", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "350", "unit": "g"}, "application_area": [], "packaging_type": "Bag", "packaging_material": [], "other": []}
+
+=== Article 52353 ===
+GOOD: {"pack_size": {"value": "150", "unit": "Pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "Pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 214664 ===
+GOOD: {"pack_size": {"value": "20", "unit": "pack"}, "application_area": ["Immune System"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "20", "unit": "pack"}, "application_area": ["Immune System"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 181441 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "200", "unit": "ml"}, "application_area": ["Face"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 460300 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 227492 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "2", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 54405 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "21", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 454701002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 171222005 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "800", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 470156 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "900", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 170959003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "450", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 469886 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "236", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 184304 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Box", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "9", "unit": "piece"}, "application_area": [], "packaging_type": "Box", "packaging_material": [], "other": []}
+
+=== Article 155819 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "600", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 476931002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "36", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 455831 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "200", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 461050 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 460836 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 412988003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 125145 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "300", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 206883005 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "300", "unit": "ml"}, "application_area": ["Hair"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 24378 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 431748 ===
+GOOD: {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": ["Systemic"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": ["Systemic"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 455336 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "12", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 330938 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Box", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "pack"}, "application_area": [], "packaging_type": "Box", "packaging_material": [], "other": []}
+
+=== Article 29126 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "25", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 30247 ===
+GOOD: {"pack_size": {"value": "75", "unit": "millilitre (ml)"}, "application_area": ["Pulse points"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "75", "unit": "millilitre (ml)"}, "application_area": ["Pulse points"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 204179 ===
+GOOD: {"pack_size": {"value": "30", "unit": "Capsules"}, "application_area": ["Body"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "Capsules"}, "application_area": ["Body"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 209504 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 438047002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "300", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 61444 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 143205 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "36", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 474326 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 215703004 ===
+GOOD: {"pack_size": {"value": "400", "unit": "millilitre (ml)"}, "application_area": ["Hair"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "400", "unit": "millilitre (ml)"}, "application_area": ["Hair"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 87666 ===
+GOOD: {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": ["Internal"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": ["Internal"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 469898 ===
+GOOD: {"pack_size": {"value": "236", "unit": "millilitre (ml)"}, "application_area": ["Hair", "Body"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "236", "unit": "millilitre (ml)"}, "application_area": ["Hair", "Body"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 821002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Pouch", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "1", "unit": "kg"}, "application_area": [], "packaging_type": "Pouch", "packaging_material": [], "other": []}
+
+=== Article 219718 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 175430 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "200", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 469530 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "90", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 177165 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 20043 ===
+GOOD: {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 431770 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 54620 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 436796 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 451909 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 194461 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "tablets"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 331878 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 472393 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 437130 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "500", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 445155 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "Aerosol can", "packaging_material": [], "other": []}
+
+=== Article 388853 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 110945 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "200", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 464468 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 93090 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Box", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "12", "unit": "pack"}, "application_area": [], "packaging_type": "Box", "packaging_material": [], "other": []}
+
+=== Article 463727 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 54230 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 141147010 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 475836002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "600", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 158851 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": ["Face"], "packaging_type": "Jar", "packaging_material": [], "other": []}
+
+=== Article 22738 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Box", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "pack"}, "application_area": [], "packaging_type": "Box", "packaging_material": [], "other": []}
+
+=== Article 173949 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": ["Face"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 454690 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "500", "unit": "ml"}, "application_area": ["Body"], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 426109 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "15", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 17533 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "180", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 334285002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "500", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 431301002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "24", "unit": "pieces"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 204648 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "200", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 467734 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "500", "unit": "ml"}, "application_area": ["Body"], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 438924003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": ["Lips"], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 463746008 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": ["Lips"], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 383086001 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "15", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 449284 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "7", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 428977 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Box", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "5", "unit": "pieces"}, "application_area": ["Face"], "packaging_type": "Box", "packaging_material": [], "other": []}
+
+=== Article 449720003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 324430003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "500", "unit": "ml"}, "application_area": ["Body"], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 404745 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Tub", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "ml"}, "application_area": [], "packaging_type": "Tub", "packaging_material": [], "other": []}
+
+=== Article 220359001 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Tube", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "Tube", "packaging_material": [], "other": []}
+
+=== Article 203472 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 463598001 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "5", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 91761 ===
+GOOD: {"pack_size": {"value": "30", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 476198 ===
+GOOD: {"pack_size": {"value": "100", "unit": "millilitre (ml)"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "millilitre (ml)"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 35590 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "4", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 334257 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "200", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 445941 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 3245 ===
+GOOD: {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 174036 ===
+GOOD: {"pack_size": {"value": "300", "unit": "millilitre (ml)"}, "application_area": ["Hair", "Body"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "300", "unit": "millilitre (ml)"}, "application_area": ["Hair", "Body"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 475166004 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "40", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 365311 ===
+GOOD: {"pack_size": {"value": "70", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "70", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 462367 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 427697 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "400", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 188980 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 38754 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "75", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 54081 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 57200 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": ["Oral"], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 29396 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "500", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 207191002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 471124003 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 61902 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 405304 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "500", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 460382 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "5", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 47383 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 96471 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "25", "unit": "ml"}, "application_area": ["Face"], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 23439 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 157034 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "10", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 464005 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "10", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 147772 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 335639 ===
+GOOD: {"pack_size": {"value": "20", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "20", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 218067 ===
+GOOD: {"pack_size": {"value": "250", "unit": "millilitre (ml)"}, "application_area": ["Hair"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "millilitre (ml)"}, "application_area": ["Hair"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 463379 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "tablets"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 429170001 ===
+GOOD: {"pack_size": {"value": "300", "unit": "millilitre (ml)"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "300", "unit": "millilitre (ml)"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 449967 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 454463 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "300", "unit": "ml"}, "application_area": ["Hair"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 467557 ===
+GOOD: {"pack_size": {"value": "30", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 171343 ===
+GOOD: {"pack_size": {"value": "1", "unit": "Litre (L)"}, "application_area": ["Hair", "Scalp"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "1", "unit": "Litre (L)"}, "application_area": ["Hair", "Scalp"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 460195 ===
+GOOD: {"pack_size": {"value": "100", "unit": "millilitre (ml)"}, "application_area": ["Body"], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "millilitre (ml)"}, "application_area": ["Body"], "packaging_type": "Jar", "packaging_material": [], "other": []}
+
+=== Article 425930 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 458713 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "200", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 431696 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "capsules"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 197490 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "40", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 135208 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "20", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 475402002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "300", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 427884001 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "200", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 68570 ===
+GOOD: {"pack_size": {"value": "60", "unit": "tablets"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "tablets"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 31701 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 476405 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 59663 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "300", "unit": "ml"}, "application_area": ["Hair"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 119126 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "75", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 456806 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Aerosol can", "packaging_material": [], "other": []}
+
+=== Article 94690 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "450", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 454199 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "125", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 32330 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "8", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 413331 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "828", "unit": "ml"}, "application_area": ["Hair"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 432370 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 473048 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "7,7", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 218996 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 63535 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "375", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 131248 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "20", "unit": "pack"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 456132 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "125", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 336624002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "40", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 451210 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 431600005 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "50", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 177837007 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "300", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 447516 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "128", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 299205 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "10", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 463599001 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "23", "unit": "g"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 80725 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "120", "unit": "capsules"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 175688 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "237", "unit": "ml"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 384761 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "60", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 48421 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "100", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 207946 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "Tray", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "25", "unit": "ml"}, "application_area": [], "packaging_type": "Tray", "packaging_material": [], "other": []}
+
+=== Article 17525 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "30", "unit": "pack"}, "application_area": [], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 81535 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "ml"}, "application_area": ["Hair"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 433750 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "ml"}, "application_area": ["Face"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 450464 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "800", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 458532 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "250", "unit": "ml"}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+
+=== Article 472089002 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "150", "unit": "ml"}, "application_area": ["Hair"], "packaging_type": "Bottle", "packaging_material": [], "other": []}
+
+=== Article 441778010 ===
+GOOD: {"pack_size": {"value": "", "unit": ""}, "application_area": [], "packaging_type": "", "packaging_material": [], "other": []}
+BAD : {"pack_size": {"value": "", "unit": ""}, "application_area": ["Lips"], "packaging_type": "", "packaging_material": [], "other": []}
+

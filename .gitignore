@@ -5,3 +5,8 @@ __pycache__/
 .DS_Store
 *.fdmdownload
 submissions/checkpoint_*.csv
+
+*.zip
+product_images*/
+*:Zone.Identifier
+product_images.zip

@@ -1,0 +1,12 @@
+import json
+
+path = "/mnt/c/Users/ASUS/.gemini/antigravity/brain/8065d0e0-3e40-4ce7-b2c7-7d86839cf58a/browser_sandbox/outputs/step_12.json"
+with open(path, "r", encoding="utf-8") as f:
+    d = json.load(f)
+
+text = d.get("value", {}).get("text", "")
+idx = text.find("When a submission crashes")
+if idx != -1:
+    print(text[idx-200:idx+3000])
+else:
+    print("Not found")
