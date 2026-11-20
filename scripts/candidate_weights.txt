@@ -1,0 +1,70 @@
+ID 50903: 'Solal Naturally Sweet Powder 250g' -> 250 g
+ID 410734: 'Tony Ferguson Quinoa 500g' -> 500 g
+ID 447902: 'Nestlé NAN Special Pro HA From 12 - 36 Months Milk Powder 800g' -> 800 g
+ID 159664: 'Nature's Choice Flax Powder 350g' -> 350 g
+ID 473080: 'USN Super Immune Hydrator Cosmopolitan 7.6 g Pack of 10' -> 7.6 g
+ID 456462: 'Motherkind Glow From Within 250g' -> 250 g
+ID 421950003: 'Früt Frozen Whole Strawberries 500g' -> 500 g
+ID 388521: 'ButtaNutt 100% Peanut Butter 250g' -> 250 g
+ID 475448: 'Barulab The Clean Vegan Mask Olive 23g' -> 23 g
+ID 206437001: 'Biogen Peptan Collagen 320g Tropical' -> 320 g
+ID 148633: 'Teejel Teething Gel 10g' -> 10 g
+ID 134212: 'Nuby DR. Tablot's Baby Tooth and Gum Cleaner Toothpaste 20g' -> 20 g
+ID 410736: 'Tony Ferguson Pysllium Husk 175g' -> 175 g
+ID 330906002: 'Simply Delish Natural Pudding 48g Chocolate' -> 48 g
+ID 207724003: 'USN Sport Vanilla Flavour Vooma Energy Endurance Fuel 36g' -> 36 g
+ID 201715007: 'Nova Dark Choc Chilli 40g' -> 40 g
+ID 156796010: 'Alette's Rusks Cranberry 450g' -> 450 g
+ID 206639007: 'Lip Ice SPF 30 UV Protect Active Lip Balm 4,5g' -> 5 g
+ID 474773004: 'Youthful Living Vegan Keto Bar Cafe Mocha 52g' -> 52 g
+ID 334159001: 'Wholesome Harvest Sugar-Free Biscuits Multigrain 75g' -> 75 g
+ID 452078: 'Novalac Junior Vanilla Flavoured Nutritional Drink 800g' -> 800 g
+ID 476144001: 'Replace Diabetic Strawberry Flavoured Shake 850g' -> 850 g
+ID 309962: 'Bright Starts Whimsical Wild Cradling Bouncer 0-9kg' -> 9 kg
+ID 154063002: '32Gi Endure 48g Tablets Orange' -> 48 g
+ID 154264003: 'HiPP Organic Creamy Oats Porridge 160g' -> 160 g
+ID 425910: 'Lifestyle Food Zeolite Powder 300g' -> 300 g
+ID 32529: 'Health Connection Wholefoods Digestive Bran 500g' -> 500 g
+ID 206422001: 'FUTURELIFE Smart Food Chocolate Flavour High Protein Cereal 500g' -> 500 g
+ID 454230: 'Nesti Villa Sole Rosso Divino Soap 250g' -> 250 g
+ID 203531003: 'Sugarlean Creamy White Chocolate 75g' -> 75 g
+ID 454701002: 'Myprotein Layered Bar cookies 60g' -> 60 g
+ID 171222005: 'Biogen Night Feed Vanilla Custard 800g' -> 800 g
+ID 470156: 'Nestlé Pelargon Acidified Infant Formula 900g' -> 900 g
+ID 436905002: 'Biogen Electrolyte Jellies 40g Strawberry' -> 40 g
+ID 476931002: 'NPL Dessert Pro Vanilla Custard 36g' -> 36 g
+ID 125145: 'Nutricia Nutilis Powder 300g' -> 300 g
+ID 157886001: 'Nature Valley Crunchy Oats & Chocolate Granola Bar 42g' -> 42 g
+ID 209504: 'Canderel Choco Wafer Bar 30g' -> 30 g
+ID 438047002: 'Biogen Creatine + Betaine 300g Tropical Punch' -> 300 g
+ID 61444: 'SAFARI Salted Peanuts & Raisins 150g' -> 150 g
+ID 143205: 'Skin Strategy Face & Neck Mask + Serum 36g' -> 36 g
+ID 170698003: 'A. Vogel Multiforce Alkaline Powder 225g' -> 225 g
+ID 821002: 'USN Chocolate Flavour Fast Grow Anabol gH All-in-One Ultra Lean Gainer 1kg' -> 1 kg
+ID 175430: 'San Remo Gluten Free Lasagna Sheets 200g' -> 200 g
+ID 475836002: 'Youthful Living Body Fit Shake & Slim Chocolate 600g' -> 600 g
+ID 449284: 'Lipsano Cherry 7g' -> 7 g
+ID 415804: 'HiPP Organic Combiotic Stage 2 Follow-Up Formula 800g' -> 800 g
+ID 334257: 'Dairy Free Cheese Smoky Provolone Style 200g' -> 200 g
+ID 416567: 'Heinz Organic Ketchup 580g' -> 580 g
+ID 475166004: 'The Truffle Lady Cocoa Crunch & Banana Milk Choc Coated Banana Energy Bar 40g' -> 40 g
+ID 427697: 'Kabrita Goat Milk Based Powered Junior Drink 400g' -> 400 g
+ID 32200: 'OsteoEze Freeze Gel 75g' -> 75 g
+ID 188980: 'INDLOVU SIWASHO VULAKUWALIWE 150G' -> 150 g
+ID 38754: 'Issey Pour Homme Deodorant Stick 75g' -> 75 g
+ID 187768003: 'Wazoogles Organic Superfood Protein Blend Unicorn Berry 500g' -> 500 g
+ID 29396: 'Health Connection Rice Flour Brown 500g' -> 500 g
+ID 207191002: 'Caring Candies Fresh Mint Chocolate 50g' -> 50 g
+ID 464005: 'Bepanthen Baby Nappy Care Ointment 10g' -> 10 g
+ID 329668001: 'PURITY Honey Flavour Baby Cereal with Milk 200g' -> 200 g
+ID 106268: 'Skin Republic Hand Repair 18g' -> 18 g
+ID 477234001: 'Indezi River Creamery Cherries & Chocolate Full Cream Yeast-Free Spoonable Kefir 500g' -> 500 g
+ID 475402002: 'Universal Animal BCAA EAA 8000 Blue Raspberry 300g' -> 300 g
+ID 119126: 'Natural Herbs And Spices Veg & Savoury Salt Seasoning 75g' -> 75 g
+ID 94690: 'Nairns Porridge Oats Gluten Free 450g' -> 450 g
+ID 473048: 'USN Hydrator Immune Cosmopolitan 7,7g' -> 7 g
+ID 63535: 'Glutagon Mix Chocolate Brownie 375g' -> 375 g
+ID 336624002: 'Sis Beta Fuel Gel strawaberry and lime 40g' -> 40 g
+ID 431600005: 'Bakali Honey & Mustard Flavoured Corn Bites 50g' -> 50 g
+ID 177837007: 'INDLOVU SIWASHO SAMANYATHELO 300G' -> 300 g
+ID 463599001: 'Essence Stay Play Gel Eyeliner Pot 01 Black 23g' -> 23 g
