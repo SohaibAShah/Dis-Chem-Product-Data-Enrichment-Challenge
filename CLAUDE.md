@@ -1,5 +1,7 @@
 # Project Instructions: Dis-Chem Product Data Enrichment Challenge (Zindi)
 
+> Read `HANDOFF.md` first (current status, ledger gaps, next steps).
+
 ## High-Priority Constraints & Rules
 - **Objective**: Enrich, validate, and standardize messy/incomplete product catalogue records into a structured JSON/text schema.
 - **Evaluation Metric**: LLM Judge Micro-F1 per field, averaged arithmetic mean across all 10 target fields.

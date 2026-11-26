@@ -20,10 +20,13 @@ Read `CLAUDE.md` too: field schema, guardrails and commands.
 | v5 cross-catalog | `build_v5_candidate.py` | sibling-catalogue text | 0.5690 | — |
 | v9 ground truth | `build_v9_ground_truth.py` | unmasked weight/dimension cells | 0.6075 | — |
 | v10 nutrition recovery | `build_v10.py` | all unmasked nutrients, pack size from name/spec, colour | 0.6176 | 73 |
-| v12 packaging | `build_v11.py` + `build_v12.py` | description ingredients (93), name variants (51), packaging/application area (80), 4 unsupported-fact fixes | **0.6339** | **55** |
+| v12 packaging | `build_v11.py` + `build_v12.py` | description ingredients (93), name variants (51), packaging/application area (80), 4 unsupported-fact fixes | 0.6339 | 55 |
+| v13 storage + claims | `build_v13.py` | missing "Storage:" sentences (7 rows), positively stated claims → specs.other (85 rows: vegan, BPA free, gluten free, paraben free, cruelty free, dermatologically tested, halaal, kosher, recyclable) | 0.6343 | 55 |
+| v14 source text | `build_v14.py` + `text_from_source.py` | short_description = input Short Description verbatim (573 rows changed); long_description = name + body + key features + usage from input (677 rows). Template token-F1: SD 0.58→0.80, LD 0.66→0.795 | **0.6470** | **50** |
+| v15 default storage (bet) | `build_v15.py` | v14 + "Store in a cool, dry place." on 213 empty-storage consumables (baby hygiene, vitamins, baby foods, nutrition, personal care, maternity; accessories/chilled/fragrance excluded). NOT evidence-based per record — user approved 2026-11-26 against the CLAUDE.md guardrail; v14 stays the evidence-only fallback | not yet scored | — |
 
-13 of 20 submissions used as of 2026-11-25. Leader 0.7417; 8th place 0.6831.
-Lesson so far: every "add facts explicitly stated in the record" step raised the score.
+15 of 20 submissions used as of 2026-11-26 (5 left). Leader 0.7417; 8th place 0.6831.
+Lesson so far: adding facts explicitly stated in the record raised the score each time, but v13 gained only +0.0004, so small structured additions have hit diminishing returns. The 3 text fields are the likely remaining lever.
 
 ## Where things stand (older notes below may be stale)
 
