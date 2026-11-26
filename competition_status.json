@@ -1,0 +1,15 @@
+{
+  "platform": "zindi",
+  "competition_url": null,
+  "rank": 52,
+  "total_participants": null,
+  "best_public_score": 0.648321929,
+  "metric": "LLM-judge micro-F1 per field, averaged over fields (higher is better)",
+  "submissions_used": 16,
+  "submissions_limit": 20,
+  "daily_used": null,
+  "daily_limit": 2,
+  "deadline": "2026-12-14",
+  "updated_at": "2026-11-26T14:04:49Z",
+  "source": "user's Zindi leaderboard screenshot (2026-11-26) and user-stated limits in HANDOFF.md"
+}

@@ -10,3 +10,5 @@ submissions/checkpoint_*.csv
 product_images*/
 *:Zone.Identifier
 product_images.zip
+
+cache/
