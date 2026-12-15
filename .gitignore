@@ -12,3 +12,5 @@ product_images*/
 product_images.zip
 
 cache/
+.env
+.env.*
