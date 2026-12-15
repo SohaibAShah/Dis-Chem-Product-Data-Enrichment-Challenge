@@ -19,6 +19,13 @@
 
 The **Dis-Chem Product Data Enrichment Challenge** tasks participants with enriching, validating, and standardizing **1,157 masked retail pharmacy product records** (`Test_Masked.csv`) alongside **1,362 packaging images** into a strict 11-column structured JSON/text schema (`submission_format.json`).
 
+### Competition Links
+
+- **Competition Overview**: [Dis-Chem Product Data Enrichment Challenge on Zindi](https://zindi.world/competitions/dischem-product-data-entichment-challenge)
+- **Dataset & Rules**: [Data & Challenge Documentation](https://zindi.world/competitions/dischem-product-data-entichment-challenge/data)
+- **Public Leaderboard**: [Competition Leaderboard](https://zindi.world/competitions/dischem-product-data-entichment-challenge/leaderboard)
+- **Discussion Forum**: [Participant & Staff Discussions](https://zindi.world/competitions/dischem-product-data-entichment-challenge/discussions)
+
 - **Evaluation Metric**: Field-wise **LLM-Judge Micro-F1**, averaged arithmetically across all 10 target enrichment fields:
   $$\text{F1} = \frac{2 \times \text{TP}}{2 \times \text{TP} + \text{FP} + \text{FN}}$$
 - **Core Content Guardrail**: *"An accurate omission is better than a plausible invention."* Unsupported facts are penalized as False Positives, and any field listed in `do_not_predict_fields` must remain empty.
@@ -111,7 +118,7 @@ Tracked across 20 competition submissions (`HANDOFF.md`), followed by the **rule
 ## Repository Structure
 
 ```text
-Zindi_Dis_Chem/
+Dis-Chem-Product-Data-Enrichment-Challenge/
 ├── src/
 │   ├── schema.py                # Pydantic schemas matching submission_format.json
 │   ├── validator.py             # Strict schema, JSON, & do_not_predict_fields validator
